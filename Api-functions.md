@@ -32,17 +32,17 @@
 ## userlist 	
 - Purpose : to give list of people as per blood group
 - Parameters required : category_id
-- Access as : 
-- Returns : 
+- Access as : "api/userlist"
+- Returns : list of users
  
 ## active 
-- Purpose : 
-- Parameters required : 
-- Access as : 
-- Returns : 
+- Purpose : to make user available for donating.
+- Parameters required : NONE
+- Access as : "api/active"
+- Returns : success/failure message
 
 ## notactive 
-- Purpose : 
-- Parameters required : 
-- Access as : 
-- Returns : 
+- Purpose : to make user unavailable for donating
+- Parameters required : NONE
+- Access as : "api/notactive"
+- Returns : success/failure message
