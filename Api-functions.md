@@ -7,8 +7,8 @@
 - notactive 
  
 note:  
-[status_code=0] whenever the operation is success 
-[status_code =other that 0] if the operation is failure
+* [status_code=0] whenever the operation is success 
+* [status_code =other that 0] if the operation is failure
 
 ## login
 - Purpose : To log into the system.
