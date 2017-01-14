@@ -12,9 +12,9 @@
 
 ## login
 - **Purpose**: To log into the system.
-- ****Parameters required**** : "username" and "password".
-- ****Access as**** : "api/login?username=&password=".
-- ****Returns**** : authenticated token value.
+- **Parameters required** : "username" and "password".
+- **Access as** : "api/login?username=&password=".
+- **Returns** : authenticated token value.
 
 
 ## bgroups
