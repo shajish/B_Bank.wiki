@@ -1,48 +1,48 @@
 # All Api services
-- login 
+- login
 - bgroups
-- register 
-- userlist 	
-- active 
-- notactive 
- 
+- register
+- userlist
+- active
+- notactive
+
 ### Note:  
 *  whenever the operation is success  [status_code=0]
 *  if the operation is failure        [status_code =other that 0] 
 
 ## login
 - **Purpose**: To log into the system.
-- **Parameters required** : "username" and "password".
-- **Access as** : "api/login?username=&password=".
-- **returns** : authenticated token value.
+- ****Parameters required**** : "username" and "password".
+- ****Access as**** : "api/login?username=&password=".
+- ****Returns**** : authenticated token value.
 
 
 ## bgroups
-- Purpose : To give blood category list.
-- Parameters required : NONE.
-- Access as : "api/bgroup"
-- Returns : id and blood group 
+- **Purpose** : To give blood category list.
+- **Parameters required** : NONE.
+- **Access as** : "api/bgroup"
+- **Returns** : id and blood group
 
 ## register
-- Purpose : To register new user
-- Parameters required :  username,password,name,email,location,contacts,category_id
-- Access as : "api/register"
-- Returns : success or failure message
+- **Purpose** : To register new user
+- **Parameters required** :  username,password,name,email,location,contacts,category_id
+- **Access as** : "api/register"
+- **Returns** : success or failure message
 
 ## userlist 	
-- Purpose : to give list of people as per blood group
-- Parameters required : category_id
-- Access as : "api/userlist"
-- Returns : list of users
- 
+- **Purpose** : to give list of people as per blood group
+- **Parameters required** : category_id
+- **Access as** : "api/userlist"
+- **Returns** : list of users
+
 ## active 
-- Purpose : to make user available for donating.
-- Parameters required : NONE
-- Access as : "api/active"
-- Returns : success/failure message
+- **Purpose** : to make user available for donating.
+- **Parameters required** : NONE
+- **Access as** : "api/active"
+- **Returns** : success/failure message
 
 ## notactive 
-- Purpose : to make user unavailable for donating
-- Parameters required : NONE
-- Access as : "api/notactive"
-- Returns : success/failure message
+- **Purpose** : to make user unavailable for donating
+- **Parameters required** : NONE
+- **Access as** : "api/notactive"
+- **Returns** : success/failure message
