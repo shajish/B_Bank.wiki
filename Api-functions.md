@@ -11,7 +11,7 @@
 *  if the operation is failure        [status_code =other that 0] 
 
 ## login
-- **Purpose **: To log into the system.
+- **Purpose**: To log into the system.
 - **Parameters required** : "username" and "password".
 - **Access as** : "api/login?username=&password=".
 - **returns** : authenticated token value.
