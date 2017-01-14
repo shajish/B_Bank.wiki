@@ -6,3 +6,9 @@ All Api services
 - active 
 - notactive 
  
+
+login
+- Purpose : To log into the system.
+- Parameters required : "username" and "password".
+- Access as : "api/login?username=&password=".
+- returns : authenticated token value.
