@@ -1,8 +1,8 @@
 # All Api services
 - login 
 - bgroups
-- userlist 	
 - register 
+- userlist 	
 - active 
 - notactive 
  
@@ -16,14 +16,27 @@
 
 ## bgroups
 - Purpose : To give blood category list.
-- Parameteres required : NONE.
+- Parameters required : NONE.
 - Access as : "api/bgroup"
 - Returns : id and blood group 
-`[{"id":1,"name":"A +"},{"id":2,"name":"A -"}]`
 
+## register
+- Purpose : 
+- Parameters required : 
+- Access as : 
+- Returns : 
 
 ## userlist 	
 - Purpose : to give list of people as per blood group
-## register 
+ 
 ## active 
+- Purpose : 
+- Parameters required : 
+- Access as : 
+- Returns : 
+
 ## notactive 
+- Purpose : 
+- Parameters required : 
+- Access as : 
+- Returns : 
