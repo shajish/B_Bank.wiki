@@ -6,9 +6,7 @@
 - active 
 - notactive 
  
-Note:  
-***
-
+### Note:  
 *  whenever the operation is success  [status_code=0]
 *  if the operation is failure        [status_code =other that 0] 
 
@@ -29,10 +27,13 @@ Note:
 - Purpose : To register new user
 - Parameters required :  username,password,name,email,location,contacts,category_id
 - Access as : "api/register"
-- Returns : 
+- Returns : success or failure message
 
 ## userlist 	
 - Purpose : to give list of people as per blood group
+- Parameters required : category_id
+- Access as : 
+- Returns : 
  
 ## active 
 - Purpose : 
