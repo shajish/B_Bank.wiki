@@ -1,1 +1,8 @@
-1> Perform "composer update"
+All Api services
+- login 
+- bgroups
+- userlist 	
+- register 
+- active 
+- notactive 
+ 
