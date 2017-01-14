@@ -6,6 +6,9 @@
 - active 
 - notactive 
  
+note:  
+[status_code=0] whenever the operation is success 
+[status_code =other that 0] if the operation is failure
 
 ## login
 - Purpose : To log into the system.
@@ -21,9 +24,9 @@
 - Returns : id and blood group 
 
 ## register
-- Purpose : 
-- Parameters required : 
-- Access as : 
+- Purpose : To register new user
+- Parameters required :  username,password,name,email,location,contacts,category_id
+- Access as : "api/register"
 - Returns : 
 
 ## userlist 	
