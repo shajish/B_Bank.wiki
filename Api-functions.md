@@ -48,12 +48,14 @@
 - **Returns** : list of users
 
 ## active 
+- **Method**: GET
 - **Purpose** : to make user available for donating.
 - **Parameters required** : NONE
 - **Access as** : "api/active"
 - **Returns** : success/failure message
 
 ## notactive 
+- **Method**: GET
 - **Purpose** : to make user unavailable for donating
 - **Parameters required** : NONE
 - **Access as** : "api/notactive"
