@@ -1,6 +1,7 @@
 # All Api services
 - login
 - bgroups
+- district
 - register
 - userlist
 - active
