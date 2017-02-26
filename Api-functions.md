@@ -43,7 +43,7 @@
 ## userlist 
 - **Method**: POST	
 - **Purpose** : to give list of people as per blood group
-- **Parameters required** : category_id
+- **Parameters required** : category_id also district_id[optional paramenter for filtering]
 - **Access as** : "api/userlist"
 - **Returns** : list of users
 
