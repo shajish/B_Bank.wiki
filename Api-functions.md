@@ -11,6 +11,7 @@
 *  if the operation is failure        [status_code =other that 0] 
 
 ## login
+- **Method**: POST
 - **Purpose**: To log into the system.
 - **Parameters required** : "username" and "password".
 - **Access as** : "api/login?username=&password=".
@@ -18,18 +19,28 @@
 
 
 ## bgroups
+- **Method**: GET
 - **Purpose** : To give blood category list.
 - **Parameters required** : NONE.
 - **Access as** : "api/bgroup"
 - **Returns** : id and blood group
 
+## district
+- **Method**: GET
+- **Purpose** : To list of districts.
+- **Parameters required** : NONE.
+- **Access as** : "api/district"
+- **Returns** : id and district name
+
 ## register
+- **Method**: POST
 - **Purpose** : To register new user
 - **Parameters required** :  username,password,name,email,location,contacts,category_id
 - **Access as** : "api/register"
 - **Returns** : success or failure message
 
-## userlist 	
+## userlist 
+- **Method**: POST	
 - **Purpose** : to give list of people as per blood group
 - **Parameters required** : category_id
 - **Access as** : "api/userlist"
