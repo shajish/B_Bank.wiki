@@ -1,5 +1,6 @@
 # All Api services
 - login
+- logout
 - bgroups
 - district
 - register
@@ -17,6 +18,14 @@
 - **Parameters required** : "username" and "password".
 - **Access as** : "api/login?username=&password=".
 - **Returns** : authenticated token value.
+
+## logout
+- **Method**: GET
+- **Purpose**: To log out from the system.
+- **Requires**: authenticated token.
+- **Parameters required** : NONE
+- **Access as** : "api/logout
+- **Returns** : message of success/failure
 
 
 ## bgroups
